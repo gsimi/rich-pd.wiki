@@ -6,4 +6,4 @@ There are currently two main subdirectories:
 * and another one for the pmt test facilitity
 `    pmt-test-facility/`
 
-Quick start guide
+Quick start guide [[Setup]]
