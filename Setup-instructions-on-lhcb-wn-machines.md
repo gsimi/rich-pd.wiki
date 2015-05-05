@@ -1,0 +1,22 @@
+    # setup root
+    . /cvmfs/lhcb.cern.ch/group_login.sh 
+    . /cvmfs/lhcb.cern.ch/lib/RootConfig/5.34.18/x86_64-slc6-gcc48-opt/bin/thisr    oot.sh
+    
+    # download from the repository using svn
+    #  [with git instead do: git clone git@github.com:gsimi/rich-pd.git]
+     svn co --depth empty https://github.com/gsimi/rich-pd
+     cd rich-pd/
+     svn update trunk
+     cd trunk/
+    
+    # setup the location of the data
+     cd rich-pd/trunk/pmt-test-facility/workdir/
+     ln -s /home/data/rich-pd/pmttest/dataset2/ data
+     root -l
+    
+    # compile and run a fit
+    root [0] .L analysis/pmtfitf.cc+
+    root [1] .L analysis/fitscan.cc+
+    root [2] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,true,6)
+    root [3] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,true,5)
+    root [4] drawcontributions_gaus(f)
