@@ -5,3 +5,5 @@ There are currently two main subdirectories:
 `    testbeam-simulation/`
 * and another one for the pmt test facilitity
 `    pmt-test-facility/`
+
+Quick start guide
