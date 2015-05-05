@@ -1,6 +1,6 @@
     # setup root
     . /cvmfs/lhcb.cern.ch/group_login.sh 
-    . /cvmfs/lhcb.cern.ch/lib/RootConfig/5.34.18/x86_64-slc6-gcc48-opt/bin/thisr    oot.sh
+    . /cvmfs/lhcb.cern.ch/lib/RootConfig/5.34.18/x86_64-slc6-gcc48-opt/bin/thisroot.sh
     
     # download from the repository using svn
     #  [with git instead do: git clone git@github.com:gsimi/rich-pd.git]
