@@ -6,4 +6,4 @@ There are currently two main subdirectories:
 * and another one for the pmt test facilitity
 `    pmt-test-facility/`
 
-link:https://github.com/gsimi/rich-pd/wiki/Setup--on-lhcb-wn-machines[Quick start guide on lhcb-wn machines]
+[Quick start guide on lhcb-wn machines](https://github.com/gsimi/rich-pd/wiki/Setup--on-lhcb-wn-machines)
