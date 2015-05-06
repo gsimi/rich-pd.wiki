@@ -1,3 +1,6 @@
+    # remote connection
+    ssh -Y lhcb-wn-01.pn.pd.infn.it
+
     # setup root
     . /cvmfs/lhcb.cern.ch/group_login.sh 
     . /cvmfs/lhcb.cern.ch/lib/RootConfig/5.34.18/x86_64-slc6-gcc48-opt/bin/thisroot.sh
@@ -11,7 +14,7 @@
     
     # setup the location of the data
      cd rich-pd/trunk/pmt-test-facility/workdir/
-     ln -s /home/data/rich-pd/pmttest/dataset2/ data
+     ln -s /lhcbdata/rich/data/dataset2/ data
      root -l
     
     # compile and run a fit
