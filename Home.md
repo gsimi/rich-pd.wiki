@@ -1,12 +1,11 @@
 Welcome to the rich-pd wiki!
-This repository is intended to host the software developed by the Padova group for for the upgrade of the LHCb RICH.
+This [repository](https://github.com/gsimi/rich-pd) is intended to host the software developed by the Padova group for for the upgrade of the LHCb RICH.
 There are currently two main subdirectories: 
 * one for the test beam 
 `    testbeam-simulation/`
 * and another one for the pmt test facilitity
 `    pmt-test-facility/`
 
-The repository is [here](https://github.com/gsimi/rich-pd).
-
-[Quick start guide](https://github.com/gsimi/rich-pd/wiki/Setup--on-lhcb-wn-machines)
+* [Quick start guide](https://github.com/gsimi/rich-pd/wiki/Setup--on-lhcb-wn-machines)
  to setup the software on lhcb-wn machines.
+* [Development projects in progress](https://github.com/gsimi/rich-pd/wiki/Developments-in-progress)
