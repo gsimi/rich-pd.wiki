@@ -20,6 +20,7 @@
     # compile and run a fit
     root [0] .L analysis/pmtfitf.cc+
     root [1] .L analysis/fitscan.cc+
-    root [2] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,true,6)
-    root [3] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,true,5)
+    root [2] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,true,5)
+    root [3] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,true,3)
     root [4] drawcontributions_gaus(f)
+    root [5] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,true,6)
