@@ -7,6 +7,6 @@ There are currently two main subdirectories:
 `    pmt-test-facility/`
 
 Child pages:
-* [[Setup  on lhcb wn machines and quick start]]
+* [[Initial setup and quick start]]
 * [[Developments in progress]]
 
