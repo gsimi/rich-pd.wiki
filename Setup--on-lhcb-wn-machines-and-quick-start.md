@@ -1,3 +1,7 @@
+* Download and install git http://git-scm.com/downloads
+* Setup git https://help.github.com/articles/set-up-git/
+
+
     # remote connection
     ssh -Y lhcb-wn-01.pn.pd.infn.it
 
