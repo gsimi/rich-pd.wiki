@@ -7,6 +7,6 @@ There are currently two main subdirectories:
 `    pmt-test-facility/`
 
 Child pages:
-* [Quick start guide](https://github.com/gsimi/rich-pd/wiki/Setup--on-lhcb-wn-machines-and-quick-start)
- to setup the software on lhcb-wn machines.
-* [Developments in progress](https://github.com/gsimi/rich-pd/wiki/Developments-in-progress)
+* [[Setup  on lhcb wn machines and quick start]]
+* [[Developments in progress]]
+
