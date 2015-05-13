@@ -1,6 +1,11 @@
-* Download and install git http://git-scm.com/downloads
-* Setup git https://help.github.com/articles/set-up-git/
+Download and install git 
+* http://git-scm.com/downloads
 
+Setup git 
+* https://help.github.com/articles/set-up-git/
+
+
+Setup the environment
 
     # remote connection
     ssh -Y lhcb-wn-01.pn.pd.infn.it
@@ -9,19 +14,27 @@
     . /cvmfs/lhcb.cern.ch/group_login.sh 
     . /cvmfs/lhcb.cern.ch/lib/RootConfig/5.34.18/x86_64-slc6-gcc48-opt/bin/thisroot.sh
     
+Download the package using git
+
+    git clone git@github.com:gsimi/rich-pd.git 
+
+or download using svn
+
     # download from the repository using svn
-    #  [with git instead do: git clone git@github.com:gsimi/rich-pd.git]
      svn co --depth empty https://github.com/gsimi/rich-pd
      cd rich-pd/
      svn update trunk
      cd trunk/
     
-    # setup the location of the data
-     cd rich-pd/trunk/pmt-test-facility/workdir/
-     ln -s /lhcbdata/rich/data/dataset2/ data
-     root -l
+Setup the location of the data [using svn add  "/trunk" after "rich-pd" ] 
+
+     cd rich-pd/pmt-test-facility/workdir/
+     ln -s [path-to-basedir]/rich-pd/trunk/pmt-test-facility/sample_data/ data
+     # on lhcb-wn machines data is also in /lhcbdata/rich/data/dataset2/ 
     
-    # compile and run a fit
+Compile and run a fit
+
+    root -l
     root [0] .L analysis/pmtfitf.cc+
     root [1] .L analysis/fitscan.cc+
     root [2] TF1 *f=fitscan("data/px32/950V/ph.root",0,1,false,5)
