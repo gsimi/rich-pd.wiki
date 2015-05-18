@@ -26,7 +26,7 @@ or download using svn
      svn update trunk
      cd trunk/
     
-Setup the location of the data [using svn add  "/trunk" after "rich-pd" ] 
+Setup the location of the data [if using svn add the string "/trunk" after "rich-pd" ] 
 
      cd rich-pd/pmt-test-facility/workdir/
      ln -s [path-to-basedir]/rich-pd/trunk/pmt-test-facility/sample_data/ data
