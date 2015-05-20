@@ -51,6 +51,6 @@ Fit a list of files and display a matrix of the results
     root [2] mfitscan()
     root [3] TTree *t=getTree()
     root [4] TH2F h("hg","gain vs pix number",8,0,8,8,0,8)
-    root [5] t->Draw("pxNumber%8:int(pxNumber/8.)>>hg","npe","colz")
+    root [5] t->Draw("pxNumber%8:int(pxNumber/8.)>>hg","gain","colz")
     root [6] TBrowser* b= new TBrowser 
     root [7] t->Browse(b)
